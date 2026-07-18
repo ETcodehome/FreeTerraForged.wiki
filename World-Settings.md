@@ -156,7 +156,7 @@
 <thead>
     <tr>
       <td colspan="3" padding="10px">
-        <strong>Strongly influences the generation shape of legacy continents. Not available for UPLIFT or MULTI-IMPROVED continent types.</strong>
+        <strong>Modifying this changes the overall world scale of continents generated. Modifies the size of the Voronoi cells that underpin continent generation to achieve this. Very low values break stuff.</strong>
       </td>
     </tr>
     <tr>
