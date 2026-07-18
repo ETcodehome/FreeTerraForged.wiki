@@ -502,6 +502,8 @@
 </tbody>
 </table>
 
+***
+
 ## World Height
 
 <table width="100%">
@@ -546,6 +548,8 @@
 </tbody>
 </table>
 
+***
+
 ## World Depth
 
 <table width="100%">
@@ -589,6 +593,8 @@
 </tbody>
 </table>
 
+***
+
 ## Sea level
 
 <table width="100%">
@@ -619,6 +625,44 @@ Generates an ocean free world.
       <td></td>
       <td align="center">63</td>
       <td>Vanilla Minecraft Water Level</td>
+    </tr>
+</tbody>
+</table>
+
+***
+
+## Lava level
+
+<table width="100%">
+<thead>
+    <tr>
+      <td colspan="3" padding="10px">
+        <strong>This is the distance below y0 that air and water will be replaced with lava.</strong>
+<br>‣ Generates lava lake like results.
+<br>‣ Lava levels set below world depth have no impact.
+<br>‣ Increasing the sea level will increase the y height that continents transition from shallow ocean to continent shoreline.
+      </td>
+    </tr>
+    <tr>
+      <th width="30%">Screenshot</th>
+      <th width="15%" align="center">Value</th>
+      <th width="55%">Description</th>
+    </tr>
+</thead>
+<tbody>
+    <tr>
+      <td><img src="https://github.com/user-attachments/assets/4d21d24d-2b54-42f8-a7a2-7ae89002f074" /></td>
+      <td align="center">Above sea level</td>
+      <td>Breaks many underlying assumptions of the world generation.
+<br>Generates a broken, degenerate world with a lava ocean repalcing oceans and many artifacts.
+<br>Interesting but do not recommend for a real playthrough.
+</td>
+    </tr>
+    <tr>
+      <td><img src="https://github.com/user-attachments/assets/52d059c6-b052-4675-a2f3-b8fd4ee47a0c" />
+</td>
+      <td align="center">Below 0</td>
+      <td>Tune to taste, some people like having lava lakes (Handy for Create playthroughs)</td>
     </tr>
 </tbody>
 </table>
