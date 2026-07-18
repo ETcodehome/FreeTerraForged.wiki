@@ -107,7 +107,7 @@
 <thead>
     <tr>
       <td colspan="3" padding="10px">
-        <strong>Strongly influences the generation shape of legacy continents. Not available for UPLIFT or MULTI-IMPROVED continent types.</strong>
+        <strong>Controls the overall world footprint size of continents generated.
       </td>
     </tr>
     <tr>
