@@ -545,7 +545,11 @@
 <thead>
     <tr>
       <td colspan="3" padding="10px">
-        <strong>This is the distance to the floor of the world below y0. This has one of the largest performance impacts on a world of all settings. Excessive values may require additional mods to stabilize depending on your mod stack. "Solid" chunks such as underground layers are significantly computationally expensive relative to air filled chunks, both at generation time and ongoing. High depth values will significantly increase your world save sizes.</strong>
+        <strong>This is the distance to the floor of the world below y0.</strong>
+<br>Has one of the largest performance impacts on a world of all settings. 
+<br>Excessive values may require additional mods to stabilize depending on your mod stack. 
+<br>"Solid" chunks such as underground layers are significantly computationally expensive relative to air filled chunks, both at generation time and ongoing. 
+<br>High depth values will significantly increase your world save sizes.
       </td>
     </tr>
     <tr>
@@ -584,7 +588,10 @@
 <thead>
     <tr>
       <td colspan="3" padding="10px">
-        <strong>This is the distance to the surface of the ocean relative to y0. Air blocks below this y level will be water filled oceans unless they're a cave. Increasing sea levels will not result in oceans overflowing onto generated continents (this is otherwise best managed via control points). Increasing the sea level will increase the y height that continents transition from shallow ocean to continent shoreline.</strong>
+        <strong>This is the distance to the surface of the ocean relative to y0.</strong>
+<br>Air blocks below this y level will be water filled oceans unless they're a cave.
+<br>Increasing sea levels will not result in oceans overflowing onto generated continents (this is otherwise best managed via control points).
+<br>Increasing the sea level will increase the y height that continents transition from shallow ocean to continent shoreline.
       </td>
     </tr>
     <tr>
@@ -597,7 +604,9 @@
     <tr>
       <td><img src="https://github.com/user-attachments/assets/859164b7-50cf-4f41-9b18-674f040de66b" /></td>
       <td align="center">0</td>
-      <td>Generates an ocean free world. River terminations will look weird (either disable or live with it).</td>
+      <td>
+Generates an ocean free world.
+<br>River terminations will look weird (either disable rivers or live with it).</td>
     </tr>
     <tr>
       <td></td>
