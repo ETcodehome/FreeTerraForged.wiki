@@ -310,7 +310,7 @@
 <thead>
     <tr>
       <td colspan="3" padding="10px">
-        <strong>Controls the number of noise octaves applied distorting the continent base terrain. This primarily influences how detailed coastal transitions are with lower values generating long smooth organic shapes and higher values (when combined with Continent Noise Gain and Continent Noise Lacunarity) generating more detailed profiles. Each octave adds smaller details than the previous one, so as you step up octave counts you get finer details generating. This is a double edged sword because often coastal regions can look better with fewer octaves due to the smoothing effect that water has in the real world.</strong>
+        <strong>Controls the number of noise octaves applied distorting the continent base terrain height. Lower values generate smoother terrain transitions and more organic overall shapes. Higher values (when combined with Continent Noise Gain and Continent Noise Lacunarity) generate more detailed profiles with more rapid transitions over shorter distances. Each octave adds smaller details than the previous one, so as you step up octave counts you get finer details generating. Coastal regions can look better with fewer octaves due to the smoothing effect that water has in the real world, but there is significant visual interest added to terrain generation (continent wide) by including additional octaves.</strong>
       </td>
     </tr>
     <tr>
@@ -406,13 +406,11 @@
 
 <table width="100%">
 <thead>
-    <!-- Merged description row -->
     <tr>
-      <td colspan="3">
+      <td colspan="3" padding="10px">
         <strong>Modifies the frequency of each noise octave. Higher frequencies effectively reduce the scale of noise adding more variation over shorter distances.</strong>
       </td>
     </tr>
-    <!-- Column headers aligned with previous tables -->
     <tr>
       <th width="30%">Screenshot</th>
       <th width="15%" align="center">Value</th>
@@ -425,25 +423,21 @@
       <td align="center">1.00</td>
       <td>Very little evidence of noise variance.</td>
     </tr>
-
     <tr>
       <td><img src="https://github.com/user-attachments/assets/c407633c-c22a-4541-b54e-28d32a1a3d81" /></td>
       <td align="center">2.50</td>
       <td>Small amounts of noise variance.</td>
     </tr>
-
     <tr>
       <td><img src="https://github.com/user-attachments/assets/1c6bb3bd-d55e-49d2-8f66-c2b97c0d7137" /></td>
       <td align="center">5.00</td>
       <td>Moderate noise variance.</td>
     </tr>
-
     <tr>
       <td><img src="https://github.com/user-attachments/assets/4c7412f4-46af-43cf-b0a9-17b0f4d44c44" /></td>
       <td align="center">7.50</td>
       <td>Heavy noise variance.</td>
     </tr>
-
     <tr>
       <td><img src="https://github.com/user-attachments/assets/7433d5ee-aaba-4870-9dcc-3bda086b03c5" /></td>
       <td align="center">10.00</td>
