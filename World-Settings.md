@@ -1,3 +1,7 @@
+# Continent
+
+***
+
 ## Continent Type
 
 <table width="100%">
@@ -445,3 +449,161 @@
     </tr>
 </tbody>
 </table>
+
+***
+
+# Control Points
+
+
+***
+
+# Properties
+
+***
+
+## Spawn type
+
+<table width="100%">
+<thead>
+    <tr>
+      <td colspan="3" padding="10px">
+        <strong>Controls where the player will spawn in the world. Is not 100% reliable due to how Minecraft handles safe spawning behavior, but will make a best effort which is usually pretty good.</strong>
+      </td>
+    </tr>
+    <tr>
+      <th width="30%">Screenshot</th>
+      <th width="15%" align="center">Value</th>
+      <th width="55%">Description</th>
+    </tr>
+</thead>
+<tbody>
+    <tr>
+      <td></td>
+      <td align="center">CONTINENT_CENTER</td>
+      <td>Spawns the player at the center of the nearest continent to world origin</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td align="center">ISLANDS</td>
+      <td>Deprecated? Broken? TBC</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td align="center">WORLD_ORIGIN</td>
+      <td>Spawns the player at x0 z0</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td align="center">USER_SELECTED</td>
+      <td>Spawns the player at the most recent left clicked location in either of the preview panels.</td>
+    </tr>
+</tbody>
+</table>
+
+## World Height
+
+<table width="100%">
+<thead>
+    <tr>
+      <td colspan="3" padding="10px">
+        <strong>This is the maximum build height of the world being generated above y0. This has one of the largest performance impacts on a world of all settings. Excessive values may require additional mods to stabilize depending on your mod stack. Vanilla minecraft uses a value of 320 for this. Peset configurations that are configured to generate above this height will just result in vast, flat featureless surfaces. It's your responsibility as a user to ensure modified terrain scales at the most extreme locations are configured to never exceed this value. High height values will significantly increase your world save sizes.</strong>
+      </td>
+    </tr>
+    <tr>
+      <th width="30%">Screenshot</th>
+      <th width="15%" align="center">Value</th>
+      <th width="55%">Description</th>
+    </tr>
+</thead>
+<tbody>
+    <tr>
+      <td></td>
+      <td align="center">320</td>
+      <td>Vanilla Minecraft Height</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td align="center">640</td>
+      <td>Modern Default Preset Height</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td align="center">1024</td>
+      <td>Screenarchery style values, heavy performance impact</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td align="center">2032</td>
+      <td>Must be edited in preset file directly (not exposed by deliberate design choice). Here there be monsters, ye be warned.</td>
+    </tr>
+</tbody>
+</table>
+
+## World Depth
+
+<table width="100%">
+<thead>
+    <tr>
+      <td colspan="3" padding="10px">
+        <strong>This is the distance to the floor of the world below y0. This has one of the largest performance impacts on a world of all settings. Excessive values may require additional mods to stabilize depending on your mod stack. "Solid" chunks such as underground layers are significantly computationally expensive relative to air filled chunks, both at generation time and ongoing. High depth values will significantly increase your world save sizes.</strong>
+      </td>
+    </tr>
+    <tr>
+      <th width="30%">Screenshot</th>
+      <th width="15%" align="center">Value</th>
+      <th width="55%">Description</th>
+    </tr>
+</thead>
+<tbody>
+    <tr>
+      <td></td>
+      <td align="center">64</td>
+      <td>Vanilla Minecraft Depth</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td align="center">128</td>
+      <td>Modern Default Preset Depth</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td align="center">1024</td>
+      <td>Balrogs</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td align="center">2032</td>
+      <td>Must be edited in preset file directly (not exposed by deliberate design choice). Here there be monsters, ye be warned.</td>
+    </tr>
+</tbody>
+</table>
+
+## Sea level
+
+<table width="100%">
+<thead>
+    <tr>
+      <td colspan="3" padding="10px">
+        <strong>This is the distance to the surface of the ocean relative to y0. Air blocks below this y level will be water filled oceans unless they're a cave. Increasing sea levels will not result in oceans overflowing onto generated continents (this is otherwise best managed via control points). Increasing the sea level will increase the y height that continents transition from shallow ocean to continent shoreline.</strong>
+      </td>
+    </tr>
+    <tr>
+      <th width="30%">Screenshot</th>
+      <th width="15%" align="center">Value</th>
+      <th width="55%">Description</th>
+    </tr>
+</thead>
+<tbody>
+    <tr>
+      <td><img src="https://github.com/user-attachments/assets/859164b7-50cf-4f41-9b18-674f040de66b" /></td>
+      <td align="center">0</td>
+      <td>Generates an ocean free world. River terminations will look weird (either disable or live with it).</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td align="center">63</td>
+      <td>Vanilla Minecraft Water Level</td>
+    </tr>
+</tbody>
+</table>
+
