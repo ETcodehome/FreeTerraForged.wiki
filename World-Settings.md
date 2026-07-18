@@ -52,7 +52,8 @@ Continent Shape setting values have a high impact on continent generation shape.
 ***
 
 ## Continent Shape
-Strongly influences the generation shape of legacy continents.
+Strongly influences the generation shape of legacy continents. 
+Not available for UPLIFT or MULTI-IMPROVED continent types.
 
 <table>
 
