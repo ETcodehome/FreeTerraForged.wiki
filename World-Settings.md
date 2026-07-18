@@ -399,3 +399,54 @@
     </tr>
 </tbody>
 </table>
+
+***
+
+## Continent Noise Lacunarity
+
+<table width="100%">
+<thead>
+    <tr>
+      <td colspan="3" padding="10px">
+        <strong>Modifies the frequency of each noise octave. Higher frequencies effectively reduce the scale of noise adding more variation over shorter distances.</strong>
+      </td>
+    </tr>
+    <tr>
+      <th width="30%">Screenshot</th>
+      <th width="15%" align="center">Value</th>
+      <th width="55%">Description</th>
+    </tr>
+</thead>
+<tbody>
+    <tr>
+      <td><img src="https://github.com/user-attachments/assets/f415ba5b-993d-4fa3-8050-9a2f9bcd7d54" /></td>
+      <td align="center">1.00</td>
+      <td>Very little evidence of noise variance.</td>
+    </tr>
+
+    <tr>
+      <td><img src="https://github.com/user-attachments/assets/c407633c-c22a-4541-b54e-28d32a1a3d81" /></td>
+      <td align="center">2.50</td>
+      <td>Small amounts of noise variance.</td>
+    </tr>
+
+    <tr>
+      <td><img src="https://github.com/user-attachments/assets/1c6bb3bd-d55e-49d2-8f66-c2b97c0d7137" /></td>
+      <td align="center">5.00</td>
+      <td>Moderate noise variance.</td>
+    </tr>
+
+    <tr>
+      <td><img src="https://github.com/user-attachments/assets/4c7412f4-46af-43cf-b0a9-17b0f4d44c44" /></td>
+      <td align="center">7.50</td>
+      <td>Heavy noise variance.</td>
+    </tr>
+
+    <tr>
+      <td><img src="https://github.com/user-attachments/assets/7433d5ee-aaba-4870-9dcc-3bda086b03c5" /></td>
+      <td align="center">10.00</td>
+      <td>Extreme noise evidence. Broken, erratic terrain is generated.</td>
+    </tr>
+
+</tbody>
+</table>
