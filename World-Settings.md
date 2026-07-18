@@ -661,7 +661,7 @@ Generates an ocean free world.
       <td><img src="https://github.com/user-attachments/assets/52d059c6-b052-4675-a2f3-b8fd4ee47a0c" />
 </td>
       <td align="center">Below 0</td>
-      <td>Tune to taste, some people like having lava lakes (Handy for Create playthroughs)</td>
+      <td>Tune to taste, some people like having lava lakes in the deeps (Handy for Create playthroughs)</td>
     </tr>
 </tbody>
 </table>
