@@ -406,11 +406,13 @@
 
 <table width="100%">
 <thead>
+    <!-- Merged description row -->
     <tr>
-      <td colspan="3" padding="10px">
+      <td colspan="3">
         <strong>Modifies the frequency of each noise octave. Higher frequencies effectively reduce the scale of noise adding more variation over shorter distances.</strong>
       </td>
     </tr>
+    <!-- Column headers aligned with previous tables -->
     <tr>
       <th width="30%">Screenshot</th>
       <th width="15%" align="center">Value</th>
@@ -447,6 +449,5 @@
       <td align="center">10.00</td>
       <td>Extreme noise evidence. Broken, erratic terrain is generated.</td>
     </tr>
-
 </tbody>
 </table>
