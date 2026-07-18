@@ -310,7 +310,7 @@
 <thead>
     <tr>
       <td colspan="3" padding="10px">
-        <strong>Controls the number of noise octaves applied to the continent base terrain. This primarily influences how detailed coastal transitions are with lower values generating long smooth organic shapes and higher values (when combined with Continent Noise Gain and Continent Noise Lacunarity) generating more detailed profiles. Each octave adds smaller details than the previous one, so as you step up octave counts you get finer details generating. This is a double edged sword because often coastal regions can look better with fewer octaves due to the smoothing effect that water has in the real world.</strong>
+        <strong>Controls the number of noise octaves applied distorting the continent base terrain. This primarily influences how detailed coastal transitions are with lower values generating long smooth organic shapes and higher values (when combined with Continent Noise Gain and Continent Noise Lacunarity) generating more detailed profiles. Each octave adds smaller details than the previous one, so as you step up octave counts you get finer details generating. This is a double edged sword because often coastal regions can look better with fewer octaves due to the smoothing effect that water has in the real world.</strong>
       </td>
     </tr>
     <tr>
@@ -339,6 +339,62 @@
       <td align="center">5</td>
       <td>
          Highly detailed and erratic coastal region profiles with fine grained variation.
+      </td>
+    </tr>
+</tbody>
+</table>
+
+***
+
+## Continent Noise Gain
+
+<table width="100%">
+<thead>
+    <tr>
+      <td colspan="3" padding="10px">
+        <strong>Modifies the distortion contribution strength of each octave impacting continent coastal profiles. Higher values tend to shift continents towards blobbier shapes with more erratic noise profiles around shorelines.</strong>
+      </td>
+    </tr>
+    <tr>
+      <th width="30%">Screenshot</th>
+      <th width="15%" align="center">Value</th>
+      <th width="55%">Description</th>
+    </tr>
+</thead>
+<tbody>
+    <tr>
+      <td><img src="https://github.com/user-attachments/assets/a07cf322-11f0-4696-b835-a61b4270d534" /></td>
+      <td align="center">0.00</td>
+      <td>
+        Breaks distortion approach resulting in rigid Voronoi cell derived continent shapes.
+      </td>
+    </tr>
+    <tr>
+      <td><img src="https://github.com/user-attachments/assets/18a80461-716a-4fde-9291-00d0222e5606" /></td>
+      <td align="center">0.125</td>
+      <td>
+        Leans towards heavily organic continent shapes.
+      </td>
+    </tr>
+    <tr>
+      <td><img src="https://github.com/user-attachments/assets/4dd94005-b795-4390-b60f-0877bf60bd18" /></td>
+      <td align="center">0.25</td>
+      <td>
+         Good shape, keeps organic profile but gains interest.
+      </td>
+    </tr>
+<tr>
+      <td><img src="https://github.com/user-attachments/assets/fefe63a9-d4c1-4749-b8ad-7403b956fdbd" /></td>
+      <td align="center">0.375</td>
+      <td>
+         Lots of visual interest, some homogenisation of coastal profiles beginning.
+      </td>
+    </tr>
+<tr>
+      <td><img src="https://github.com/user-attachments/assets/72225109-cd52-41b8-bf73-a9b7745529fc" /></td>
+      <td align="center">0.50</td>
+      <td>
+         Continent shape starting to be more bloblike, but lots of erratic details in edges.
       </td>
     </tr>
 </tbody>
