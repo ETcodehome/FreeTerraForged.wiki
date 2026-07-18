@@ -244,7 +244,7 @@
       <td><img src="https://github.com/user-attachments/assets/30f7576d-e87d-43d2-be96-81c9a652a4c0" /></td>
       <td align="center">0.75</td>
       <td>
-        50% of continents are skipped.
+        75% of continents are skipped.
       </td>
     </tr>
     <tr>
@@ -412,7 +412,8 @@
 <thead>
     <tr>
       <td colspan="3" padding="10px">
-        <strong>Modifies the frequency of each noise octave. Higher frequencies effectively reduce the scale of noise adding more variation over shorter distances.</strong>
+        <strong>Modifies the frequency of each noise octave.</strong>
+<br>‣ Higher frequencies effectively reduce the scale of noise adding more variation over shorter distances.
       </td>
     </tr>
     <tr>
@@ -467,7 +468,8 @@
 <thead>
     <tr>
       <td colspan="3" padding="10px">
-        <strong>Controls where the player will spawn in the world. Is not 100% reliable due to how Minecraft handles safe spawning behavior, but will make a best effort which is usually pretty good.</strong>
+        <strong>Controls where the player will spawn in the world.</strong>
+<br>‣ Is not 100% reliable due to how Minecraft handles safe spawning behavior, but will make a best effort which is usually pretty good.
       </td>
     </tr>
     <tr>
@@ -506,7 +508,12 @@
 <thead>
     <tr>
       <td colspan="3" padding="10px">
-        <strong>This is the maximum build height of the world being generated above y0. This has one of the largest performance impacts on a world of all settings. Excessive values may require additional mods to stabilize depending on your mod stack. Vanilla minecraft uses a value of 320 for this. Peset configurations that are configured to generate above this height will just result in vast, flat featureless surfaces. It's your responsibility as a user to ensure modified terrain scales at the most extreme locations are configured to never exceed this value. High height values will significantly increase your world save sizes.</strong>
+        <strong>This is the maximum build height of the world being generated above y0.</strong>
+<br>‣ Has one of the largest performance impacts on a world of all settings. 
+<br>‣ Excessive values may require additional mods to stabilize depending on your mod stack. 
+<br>‣ Peset configurations that are configured to generate above this height will just result in vast, flat featureless surfaces. 
+<br>‣ It's your responsibility as a user to ensure modified terrain scales at the most extreme locations are configured to never exceed this value. 
+<br>‣ High values will significantly increase your world save sizes.
       </td>
     </tr>
     <tr>
@@ -546,10 +553,10 @@
     <tr>
       <td colspan="3" padding="10px">
         <strong>This is the distance to the floor of the world below y0.</strong>
-<br>Has one of the largest performance impacts on a world of all settings. 
-<br>Excessive values may require additional mods to stabilize depending on your mod stack. 
-<br>"Solid" chunks such as underground layers are significantly computationally expensive relative to air filled chunks, both at generation time and ongoing. 
-<br>High depth values will significantly increase your world save sizes.
+<br>‣ Has one of the largest performance impacts on a world of all settings. 
+<br>‣ Excessive values may require additional mods to stabilize depending on your mod stack. 
+<br>‣ Solid chunks such as underground layers are significantly computationally expensive relative to air filled chunks, both at generation time and ongoing. 
+<br>‣ High depth values will significantly increase your world save sizes.
       </td>
     </tr>
     <tr>
@@ -589,9 +596,9 @@
     <tr>
       <td colspan="3" padding="10px">
         <strong>This is the distance to the surface of the ocean relative to y0.</strong>
-<br>Air blocks below this y level will be water filled oceans unless they're a cave.
-<br>Increasing sea levels will not result in oceans overflowing onto generated continents (this is otherwise best managed via control points).
-<br>Increasing the sea level will increase the y height that continents transition from shallow ocean to continent shoreline.
+<br>‣ Air blocks below this y level will be water filled oceans unless they're a cave.
+<br>‣ Increasing sea levels will not result in oceans overflowing onto generated continents (this is otherwise best managed via control points).
+<br>‣ Increasing the sea level will increase the y height that continents transition from shallow ocean to continent shoreline.
       </td>
     </tr>
     <tr>
