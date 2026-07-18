@@ -640,7 +640,6 @@ Generates an ocean free world.
         <strong>This is the distance below y0 that air and water will be replaced with lava.</strong>
 <br>‣ Generates lava lake like results.
 <br>‣ Lava levels set below world depth have no impact.
-<br>‣ Increasing the sea level will increase the y height that continents transition from shallow ocean to continent shoreline.
       </td>
     </tr>
     <tr>
