@@ -324,7 +324,7 @@
       <td><img src="https://github.com/user-attachments/assets/278ac2e4-9313-42c4-a55f-be08dbc669a8" /></td>
       <td align="center">1</td>
       <td>
-        Smooth organic continent shapes are generated in coastal regions.
+        Smooth organic continent shapes are generated in coastal regions. Because the noise is applied at a grid level some mirroring of features on adjacent continents can be visible.
       </td>
     </tr>
     <tr>
@@ -338,7 +338,7 @@
       <td><img src="https://github.com/user-attachments/assets/dea1786b-b587-4034-b10f-e247f4dbebd2" /></td>
       <td align="center">5</td>
       <td>
-         Highly detailed and erratic coastal region profiles with fine grained variation.
+         Highly detailed coastal region profiles with fine grained variation.
       </td>
     </tr>
 </tbody>
