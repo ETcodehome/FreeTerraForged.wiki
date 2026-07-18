@@ -293,10 +293,52 @@
       </td>
     </tr>
     <tr>
-      <td><img width="1167" height="1168" alt="image" src="https://github.com/user-attachments/assets/a26266cb-8126-4c6f-a201-278517abdc97" /></td>
+      <td><img src="https://github.com/user-attachments/assets/a26266cb-8126-4c6f-a201-278517abdc97" /></td>
       <td align="center">0.75</td>
       <td>
          75% of continents generated can be up to 75% smaller.
+      </td>
+    </tr>
+</tbody>
+</table>
+
+***
+
+## Continent Noise Octaves
+
+<table width="100%">
+<thead>
+    <tr>
+      <td colspan="3" padding="10px">
+        <strong>Controls the number of noise octaves applied to the continent base terrain. This primarily influences how detailed coastal transitions are with lower values generating long smooth organic shapes and higher values (when combined with Continent Noise Gain and Continent Noise Lacunarity) generating more detailed profiles. Each octave adds smaller details than the previous one, so as you step up octave counts you get finer details generating. This is a double edged sword because often coastal regions can look better with fewer octaves due to the smoothing effect that water has in the real world.</strong>
+      </td>
+    </tr>
+    <tr>
+      <th width="30%">Screenshot</th>
+      <th width="15%" align="center">Value</th>
+      <th width="55%">Description</th>
+    </tr>
+</thead>
+<tbody>
+    <tr>
+      <td><img src="https://github.com/user-attachments/assets/278ac2e4-9313-42c4-a55f-be08dbc669a8" /></td>
+      <td align="center">1</td>
+      <td>
+        Smooth organic continent shapes are generated in coastal regions.
+      </td>
+    </tr>
+    <tr>
+      <td><img src="https://github.com/user-attachments/assets/fef9d2fd-573a-4237-9819-8f5de0126b76" /></td>
+      <td align="center">3</td>
+      <td>
+        Detailed coastal regions (when combined with noise gain, lacunarity)
+      </td>
+    </tr>
+    <tr>
+      <td><img src="https://github.com/user-attachments/assets/dea1786b-b587-4034-b10f-e247f4dbebd2" /></td>
+      <td align="center">5</td>
+      <td>
+         Highly detailed and erratic coastal region profiles with fine grained variation.
       </td>
     </tr>
 </tbody>
