@@ -150,13 +150,13 @@
 
 ***
 
-## Continent Scale
+## Continent Jitter
 
 <table width="100%">
 <thead>
     <tr>
       <td colspan="3" padding="10px">
-        <strong>Modifying this changes the overall world scale of continents generated. Modifies the size of the Voronoi cells that underpin continent generation to achieve this. Very low values break stuff.</strong>
+        <strong>Applies a jitter to the continent centers generated. Higher values make continents less aligned to the underlying Voronoi cell grid.</strong>
       </td>
     </tr>
     <tr>
@@ -167,31 +167,136 @@
 </thead>
 <tbody>
     <tr>
-      <td><img src="https://github.com/user-attachments/assets/7e302179-6ebb-41f6-af8b-424ca281921d" /></td>
-      <td align="center">10000</td>
+      <td><img src="https://github.com/user-attachments/assets/53465b6a-4043-423d-9225-8ecff9f60ece" /></td>
+      <td align="center">0.50</td>
       <td>
-        Generates continents approximately 40000 blocks wide. Best for screen archery and high end rigs. Less friendly for survival play due to the significant travel distances involved. When combined with UPLIFT continent type requires high world height values to ensure terrain features don't get cut off in the middle of the continent. UPLIFT continents at this scale generate centroids approximately 400 blocks high at the continent centers.
+        Can see some of the underlying Voronoi cell grid lines.
       </td>
     </tr>
     <tr>
-      <td><img src="https://github.com/user-attachments/assets/0291ba25-8bf7-4946-b419-90da43617f4e" /></td>
-      <td align="center">4000</td>
+      <td><img src="https://github.com/user-attachments/assets/e2c4287f-2df1-4085-aba7-50875af2a902" /></td>
+      <td align="center">0.65</td>
       <td>
-        Generates continents approximately 20000 blocks wide. Great for all purpose and survival play. UPLIFT continents at this scale generate centroids approximately 200 blocks high at the continent centers.
+        Distorts the grid generating reasonable and practical continent offsets to disguise grid noise.
       </td>
     </tr>
     <tr>
-      <td><img src="https://github.com/user-attachments/assets/c06a2804-ac78-4e57-8a87-4f795169fb88" /></td>
-      <td align="center">2000</td>
+      <td><img src="https://github.com/user-attachments/assets/fb94b298-532f-47ac-bbdb-27c10457d05f" /></td>
+      <td align="center">0.80</td>
       <td>
-        Generates continents approximately 10000 blocks wide. Well suited for all purpose survival play. UPLIFT continents at this scale generate centroids approximately 100 blocks high at the continent centers. Underlying Voronoi cell noise begins to become noticable.
+        Distorts the grid about as much as is safe to do so.
       </td>
     </tr>
     <tr>
-      <td><img src="https://github.com/user-attachments/assets/2415ccf7-d02a-47e6-9384-15932b009752" /></td>
-      <td align="center">500</td>
+      <td><img src="https://github.com/user-attachments/assets/b3a184ed-1720-42d9-b61d-21529960cd19" /></td>
+      <td align="center">1.00</td>
       <td>
-        Generates continents approximately 2000 blocks wide. This size or lower tends to generate very degenerate terrain. Not recommended for general purpose play. As scales shrink lots of fundamental assumptions in the terrain generation pipelines start breaking down. Continents will tend to bleed together and yield undesirable worldgen results. UPLIFT continents at this scale generate negligible uplift. Underlying Voronoi cell noise is obvious.
+        Distorts the grid so far that occasionally continents will bridge across to each other. This is generally undesirable as it can result in bad results where rivers meet the ocean, only instead of ocean there's more continent there instead.
+      </td>
+    </tr>
+</tbody>
+</table>
+
+***
+
+## Continent Skipping
+
+<table width="100%">
+<thead>
+    <tr>
+      <td colspan="3" padding="10px">
+        <strong>Controls the chance for each independent continent to be skipped instead of generating a landmass. Useful for introducing large open ocean areas between continents.</strong>
+      </td>
+    </tr>
+    <tr>
+      <th width="30%">Screenshot</th>
+      <th width="15%" align="center">Value</th>
+      <th width="55%">Description</th>
+    </tr>
+</thead>
+<tbody>
+    <tr>
+      <td><img src="https://github.com/user-attachments/assets/1bd5c85f-34b0-4081-bcbc-2dab89a55fea" /></td>
+      <td align="center">0.00</td>
+      <td>
+        No continents are skipped.
+      </td>
+    </tr>
+    <tr>
+      <td><img src="https://github.com/user-attachments/assets/0368253c-39e8-4539-b193-ad34cd9309fc" /></td>
+      <td align="center">0.25</td>
+      <td>
+        25% of continents are skipped.
+      </td>
+    </tr>
+    <tr>
+      <td><img src="https://github.com/user-attachments/assets/ae784837-0aa8-421d-8c91-76421af83476" /></td>
+      <td align="center">0.50</td>
+      <td>
+        50% of continents are skipped.
+      </td>
+    </tr>
+    <tr>
+      <td><img src="https://github.com/user-attachments/assets/30f7576d-e87d-43d2-be96-81c9a652a4c0" /></td>
+      <td align="center">0.75</td>
+      <td>
+        50% of continents are skipped.
+      </td>
+    </tr>
+    <tr>
+      <td><img src="https://github.com/user-attachments/assets/f39f6124-129a-45b8-9461-2af621ce9c61" /></td>
+      <td align="center">1.00</td>
+      <td>
+        100% of continents are skipped, except for the continent closest to the world center. This is a great way of configuring a world for a single large continent surrounded by islands or open ocean for a seafaring / piracy style play through, especially when combined with islands.
+      </td>
+    </tr>
+</tbody>
+</table>
+
+***
+
+## Continent Size Variance
+
+<table width="100%">
+<thead>
+    <tr>
+      <td colspan="3" padding="10px">
+        <strong>Controls the percentage smaller that continent scales can potentially be reduced to.</strong>
+      </td>
+    </tr>
+    <tr>
+      <th width="30%">Screenshot</th>
+      <th width="15%" align="center">Value</th>
+      <th width="55%">Description</th>
+    </tr>
+</thead>
+<tbody>
+    <tr>
+      <td><img src="https://github.com/user-attachments/assets/1cb78985-58cd-4b28-8ab5-7e7f4a4c98c1" /></td>
+      <td align="center">0.00</td>
+      <td>
+        All continents generated use the full Voronoi cell dimensions (based on their control point values / continent shape))
+      </td>
+    </tr>
+    <tr>
+      <td><img src="https://github.com/user-attachments/assets/ead4fd42-dbcd-46ad-8a79-1ade8975514a" /></td>
+      <td align="center">0.25</td>
+      <td>
+        25% of continents generated can be up to 25% smaller.
+      </td>
+    </tr>
+    <tr>
+      <td><img src="https://github.com/user-attachments/assets/31f1a8a6-e843-4acb-abf3-6fd89aa7e00d" /></td>
+      <td align="center">0.50</td>
+      <td>
+        50% of continents generated can be up to 50% smaller.
+      </td>
+    </tr>
+    <tr>
+      <td><img width="1167" height="1168" alt="image" src="https://github.com/user-attachments/assets/a26266cb-8126-4c6f-a201-278517abdc97" /></td>
+      <td align="center">0.75</td>
+      <td>
+         75% of continents generated can be up to 75% smaller.
       </td>
     </tr>
 </tbody>
