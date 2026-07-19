@@ -482,12 +482,12 @@
     <tr>
       <td></td>
       <td align="center">CONTINENT_CENTER</td>
-      <td>Spawns the player at the center of the nearest continent to world origin</td>
+      <td>Spawns the player at the center of the nearest continent center to the currently set spawn coordinate.</td>
     </tr>
     <tr>
       <td></td>
       <td align="center">ISLANDS</td>
-      <td>Deprecated? Broken? TBC</td>
+      <td>Deprecated? Broken? TBC. Currently just sets you at x0 z0.</td>
     </tr>
     <tr>
       <td></td>
