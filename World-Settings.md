@@ -545,6 +545,11 @@
       <td align="center">2032</td>
       <td>Must be edited in preset file directly (not exposed by deliberate design choice). Here there be monsters, ye be warned.</td>
     </tr>
+    <tr>
+      <td><img src="https://github.com/user-attachments/assets/9a49deca-8770-42aa-9650-a2108b278d89" /></td>
+      <td align="center">TOO LOW</td>
+      <td>v0.0.6006 onwards: If noise configurations for a preset result in terrain being generated taller than the world limits, the truncated terrain will be highlighted in bright pink to draw attention to this fact so that terrain scales or world heights can be suitably adjusted.</td>
+    </tr>
 </tbody>
 </table>
 
