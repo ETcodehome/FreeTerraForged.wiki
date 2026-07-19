@@ -631,6 +631,12 @@ Generates an ocean free world.
       <td align="center">63</td>
       <td>Vanilla Minecraft Water Level</td>
     </tr>
+<tr>
+      <td><img src="https://github.com/user-attachments/assets/94200011-d638-4f7e-a712-e80141c746e2" /></td>
+      <td align="center">BELOW 63</td>
+      <td>Values less than the minecraft default will regualrly expose vanilla generated structures in strange ways such as ocean monuments and trial chambers.</td>
+    </tr>
+
 </tbody>
 </table>
 
