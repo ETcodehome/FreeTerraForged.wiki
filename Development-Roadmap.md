@@ -9,12 +9,12 @@
 #### Ultradeep / Ultratall Ores:
 
 > Addressing the fact that Deep and tall worlds don't spawn ores in the same quantities we would prefer for reasonable gameplay.
+> Approach sounds like an opt in toggle for extended ore generation? tbc.
 > (conceptual stage)
 
 #### Mountain Variance Slider:
 
 > Addressing the fact that Deep and tall worlds don't spawn ores in the same quantities we would prefer for reasonable gameplay.
-> Approach sounds like an opt in toggle for extended ore generation? tbc.
 > (WIP PR https://github.com/ETcodehome/ReTerraForged/pull/95)
 
 #### Fix Trail Ruins:
