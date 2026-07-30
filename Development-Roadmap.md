@@ -43,7 +43,7 @@
 > (Tested results of wiring them up, need to do a removal and cleanup PR)
 
 #### Super Secret Task
-> Do stuff once Modrinth gets their shit together
+> Do stuff once validated
 (waiting on third party)
 
 #### RTF UI
