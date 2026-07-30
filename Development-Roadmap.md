@@ -16,7 +16,7 @@
 > When rivers change vertical height they generate uniform banding and step distances which is unnatural.
 > The bands spread onto the surrounding valley floors due to the height uplift implementation. We can fix this.
 > (local branch has microterraces implemented, working on valley floor model update)
-<img width="2300" height="895" alt="image" src="https://github.com/user-attachments/assets/b647cedb-0cfc-4244-be0f-d26ca9377833" />
+<img src="https://github.com/user-attachments/assets/b647cedb-0cfc-4244-be0f-d26ca9377833" />
 
 #### Update SnowDecorator
 > Got sent some code that reportedly makes mountain snow look better. Review and productionize if reasonable
@@ -50,10 +50,6 @@
 > Update world creation to make it clearer when an RTF world is being created
 > Update Preset menu to just be less bad and more intuitive
 (concept stage)
-
-
-
-
 
 ---
 
