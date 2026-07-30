@@ -55,7 +55,7 @@
 
 ### squinch
 
-### Cave Feature Placement Fix
+#### Cave Feature Placement Fix
 > Resolving open issue [#133](https://github.com/ETcodehome/ReTerraForged/issues/133), where placed cave features don't appear above a y level of 256.
 > Cause is a vanilla Minecraft limitation that sets a max y level for cave placed features. Fix requires:
 > - Adjusting this limit to match world height
