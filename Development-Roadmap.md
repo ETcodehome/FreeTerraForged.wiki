@@ -55,6 +55,13 @@
 
 ### squinch
 
+### Cave Feature Placement Fix
+> Resolving open issue [#133](https://github.com/ETcodehome/ReTerraForged/issues/133), where placed cave features don't appear above a y level of 256.
+> Cause is a vanilla Minecraft limitation that sets a max y level for cave placed features. Fix requires:
+> - Adjusting this limit to match world height
+> - Increasing density of placed cave features for very deep/tall worlds since vanilla Minecraft also limits density of cave features across a given y column
+> (implementation stage)
+
 #### Ultradeep / Ultratall Ores
 > Addressing the fact that Deep and tall worlds don't spawn ores in the same quantities we would prefer for reasonable gameplay.
 > Approach sounds like an opt in toggle for extended ore generation? tbc.
