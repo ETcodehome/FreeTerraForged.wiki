@@ -55,12 +55,16 @@
 
 ### squinch
 
+#### Cave Biome Distribution Issues
+> Fix three closely-related issue to cave biome distribution/placement:
+> - Underground climate mapping/transitioning
+> - Underground biome bands
+> - Underground biome size scaling
+> (PR https://github.com/ETcodehome/ReTerraForged/pull/152)
+
 #### Cave Feature Placement Fix
 > Resolving open issue [#133](https://github.com/ETcodehome/ReTerraForged/issues/133), where placed cave features don't appear above a y level of 256.
-> Cause is a vanilla Minecraft limitation that sets a max y level for cave placed features. Fix requires:
-> - Adjusting this limit to match world height
-> - Increasing density of placed cave features for very deep/tall worlds since vanilla Minecraft also limits density of cave features across a given y column
-> (implementation stage)
+> Also address the fact that features fail to place more often in RTF's large, open caves (PR https://github.com/ETcodehome/ReTerraForged/pull/154)
 
 #### Ultradeep / Ultratall Ores
 > Addressing the fact that Deep and tall worlds don't spawn ores in the same quantities we would prefer for reasonable gameplay.
