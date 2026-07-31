@@ -73,6 +73,18 @@
 > Approach sounds like an opt in toggle for extended ore generation? tbc.
 > (planning)
 
+#### Improve Archipelago Generation
+> Three separate things contributing to the vertical island coastal walls:
+> - One of the noises used to roughen island coastlines can fold back over itself and create sudden drops.
+> - The island-to-ocean transition stays pretty much the same width no matter how much deeper the ocean gets, so it becomes much steeper at large oceanDepth values.
+> - Islands near continents are faded point by point, which can clip or sharply distort part of an island.
+>
+> I think the island generator needs to:
+> - Treat each island as a distinct shape
+> - Work from actual distances in blocks to both its own shoreline and nearby continents.
+>
+> That would let it scale the ocean transition properly, and place/exclude islands correctly rather than clipping them. (conceptual stage)
+
 #### Mountain Variance Slider
 > Addressing the fact that Deep and tall worlds don't spawn ores in the same quantities we would prefer for reasonable gameplay.
 > (WIP PR https://github.com/ETcodehome/ReTerraForged/pull/95)
