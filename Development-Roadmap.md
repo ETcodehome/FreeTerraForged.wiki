@@ -55,14 +55,6 @@
 
 ### squinch
 
-#### Cave Biome Distribution Issues
-> Fix three closely-related issue to cave biome distribution/placement:
-> - Underground climate mapping/transitioning
-> - Underground biome bands
-> - Underground biome size scaling
->
-> (PR https://github.com/ETcodehome/ReTerraForged/pull/152)
-
 #### Cave Feature Placement Fix
 > Resolving open issue [#133](https://github.com/ETcodehome/ReTerraForged/issues/133), where placed cave features don't appear above a y level of 256.
 > 
