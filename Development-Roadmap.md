@@ -55,11 +55,6 @@
 
 ### squinch
 
-#### Cave Feature Placement Fix
-> Resolving open issue [#133](https://github.com/ETcodehome/ReTerraForged/issues/133), where placed cave features don't appear above a y level of 256.
-> 
-> Also address the fact that features fail to place more often in RTF's large, open caves (PR https://github.com/ETcodehome/ReTerraForged/pull/154)
-
 #### Ultradeep / Ultratall Ores
 > Addressing the fact that Deep and tall worlds don't spawn ores in the same quantities we would prefer for reasonable gameplay.
 > Approach sounds like an opt in toggle for extended ore generation? tbc.
