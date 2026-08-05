@@ -55,6 +55,11 @@
 
 ### squinch
 
+#### Resolve Various Biome Issues ([#18](https://github.com/ETcodehome/FreeTerraForged/issues/18), [#57](https://github.com/ETcodehome/FreeTerraForged/issues/57), [#160](https://github.com/ETcodehome/FreeTerraForged/issues/160))
+> Somewhat prerequisite to ore generation improvements. Need correct/expectant biome behavior to properly QA biome-dependent ore conditions.
+>
+> Also worth a look after PRs [151](https://github.com/ETcodehome/FreeTerraForged/pull/151), [152](https://github.com/ETcodehome/FreeTerraForged/pull/152), [154](https://github.com/ETcodehome/FreeTerraForged/pull/154), and [163](https://github.com/ETcodehome/FreeTerraForged/pull/163) that all touched biomes in some way, whether it be biome spawning, third-party mod integration, or effects from biomes (planning).
+
 #### Ultradeep / Ultratall Ores
 > Addressing the fact that Deep and tall worlds don't spawn ores in the same quantities we would prefer for reasonable gameplay.
 > Approach sounds like an opt in toggle for extended ore generation? tbc.
@@ -71,10 +76,6 @@
 > - Work from actual distances in blocks to both its own shoreline and nearby continents.
 >
 > That would let it scale the ocean transition properly, and place/exclude islands correctly rather than clipping them. (conceptual stage)
-
-#### Mountain Variance Slider
-> Addressing the fact that Deep and tall worlds don't spawn ores in the same quantities we would prefer for reasonable gameplay.
-> (WIP PR https://github.com/ETcodehome/ReTerraForged/pull/95)
 
 #### Fix Trail Ruins
 > Addressing the fact that trail ruins are painfully obvious due to shitty placement locations natively.
