@@ -58,7 +58,7 @@
 #### Resolve Various Biome Issues ([#18](https://github.com/ETcodehome/FreeTerraForged/issues/18), [#57](https://github.com/ETcodehome/FreeTerraForged/issues/57), [#160](https://github.com/ETcodehome/FreeTerraForged/issues/160))
 > Somewhat prerequisite to ore generation improvements. Need correct/expectant biome behavior to properly QA biome-dependent ore conditions.
 >
-> Also worth a look after PRs [151](https://github.com/ETcodehome/FreeTerraForged/pull/151), [152](https://github.com/ETcodehome/FreeTerraForged/pull/152), [154](https://github.com/ETcodehome/FreeTerraForged/pull/154), and [163](https://github.com/ETcodehome/FreeTerraForged/pull/163) that all touched biomes in some way, whether it be biome spawning, third-party mod integration, or effects from biomes (planning).
+> Its also worth a deep analysis after PRs [151](https://github.com/ETcodehome/FreeTerraForged/pull/151), [152](https://github.com/ETcodehome/FreeTerraForged/pull/152), [154](https://github.com/ETcodehome/FreeTerraForged/pull/154), and [163](https://github.com/ETcodehome/FreeTerraForged/pull/163) that all touched biomes in some way, whether it be biome spawning, third-party mod integration, or effects from biomes (planning).
 
 #### Ultradeep / Ultratall Ores
 > Addressing the fact that Deep and tall worlds don't spawn ores in the same quantities we would prefer for reasonable gameplay.
