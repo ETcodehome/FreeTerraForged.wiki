@@ -455,6 +455,58 @@
 
 # Control Points
 
+<table width="100%">
+<thead>
+    <tr>
+      <td colspan="3" padding="10px">
+        <strong>These points control the layout composition of the world at the highest level.</strong>
+<br>‣ They are basically relational sliders, with each step relating to the ones either side of it.
+      </td>
+    </tr>
+    <tr>
+      <th width="30%">Screenshot</th>
+      <th width="15%" align="center">Value</th>
+      <th width="55%">Description</th>
+    </tr>
+</thead>
+<tbody>
+    <tr>
+      <td></td>
+      <td align="center">Island Inland</td>
+      <td>Where island interiors begin. Raising it shrinks island interiors and widens island shorelines.</td>
+    </tr>
+	<tr>
+      <td></td>
+      <td align="center">Island Coast</td>
+      <td>Where island coast ends. The gap between Island Inland and Island Coast controls island beach width.</td>
+    </tr>
+	<tr>
+      <td></td>
+      <td align="center">Deep Ocean</td>
+      <td>Where deep ocean ends and shallow ocean begins. Lowering it shrinks deep ocean. Raising it extends deep ocean further toward land.</td>
+    </tr>
+	<tr>
+      <td></td>
+      <td align="center">Shallow Ocean</td>
+      <td>Where shallow ocean ends and the coastal zone begins. The gap between Deep Ocean and Shallow Ocean controls how steep underwater slopes are. A narrow gap makes a steep cliff while a wide gap makes a gradual continental shelf.</td>
+    </tr>
+	<tr>
+      <td></td>
+      <td align="center">Beach</td>
+      <td>Where the beach/shore strip ends. The gap between Shallow Ocean and Beach controls beach width.</td>
+    </tr>
+	<tr>
+      <td></td>
+      <td align="center">Coast</td>
+      <td>Transition from coastal land to interior land. Affects where coast-influenced biomes give way to fully inland biomes.</td>
+    </tr>
+	<tr>
+      <td></td>
+      <td align="center">Inland</td>
+      <td>Where full interior begins. Lowering it compresses the coast-to-inland gradient, raising it stretches it out over a wider band.</td>
+    </tr>
+</tbody>
+</table>
 
 ***
 
