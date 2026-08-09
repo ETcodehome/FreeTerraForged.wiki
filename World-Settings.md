@@ -478,7 +478,7 @@
 	<tr>
       <td></td>
       <td align="center">Island Coast</td>
-      <td>Where island coast ends. The gap between Island Inland and Island Coast controls island beach width.</td>
+      <td>Where island coast ends. The gap between <i>Island Inland</i> and <i>Island Coast</i> controls island beach width.</td>
     </tr>
 	<tr>
       <td></td>
@@ -488,12 +488,12 @@
 	<tr>
       <td></td>
       <td align="center">Shallow Ocean</td>
-      <td>Where shallow ocean ends and the coastal zone begins. The gap between Deep Ocean and Shallow Ocean controls how steep underwater slopes are. A narrow gap makes a steep cliff while a wide gap makes a gradual continental shelf.</td>
+      <td>Where shallow ocean ends and the coastal zone begins. The gap between <i>Deep Ocean</i> and <i>Shallow Ocean</i> controls how steep underwater slopes are. A narrow gap makes a steep cliff while a wide gap makes a gradual continental shelf.</td>
     </tr>
 	<tr>
       <td></td>
       <td align="center">Beach</td>
-      <td>Where the beach/shore strip ends. The gap between Shallow Ocean and Beach controls beach width.</td>
+      <td>Where the beach/shore strip ends. The gap between <i>Shallow Ocean</i> and <i>Beach</i> controls beach width.</td>
     </tr>
 	<tr>
       <td></td>
