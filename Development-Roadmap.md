@@ -55,11 +55,6 @@
 
 ### squinch
 
-#### Ultradeep / Ultratall Ores
-> Addressing the fact that Deep and tall worlds don't spawn ores in the same quantities we would prefer for reasonable gameplay.
-> Approach sounds like an opt in toggle for extended ore generation? tbc.
-> (planning)
-
 #### Improve Archipelago Generation ([#18](https://github.com/ETcodehome/FreeTerraForged/issues/18))
 > Three separate things contributing to the vertical island coastal walls:
 > - One of the noises used to roughen island coastlines can fold back over itself and create sudden drops.
