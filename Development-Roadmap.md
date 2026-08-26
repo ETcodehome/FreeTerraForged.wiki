@@ -8,10 +8,6 @@
 > Reimplement standalone lakes. Treat as river variant that dont generate river sections between their isolated pools.
 > (conceptual stage)
 
-#### Vegetation Settings
-> Increase vegetation density placement
-> (local branch proof of concept)
-
 #### Fix River Banding
 > When rivers change vertical height they generate uniform banding and step distances which is unnatural.
 > The bands spread onto the surrounding valley floors due to the height uplift implementation. We can fix this.
@@ -21,14 +17,6 @@
 #### Update SnowDecorator
 > Got sent some code that reportedly makes mountain snow look better. Review and productionize if reasonable
 > (needs review / productionizing)
-
-#### River Village Fixes
-> Villages will build over rivers and it's annoying.
-> (PR in review https://github.com/ETcodehome/ReTerraForged/pull/149)
-
-#### River Flow Dynamics
-> Rivers have flow strength and direction. Drags boats and spawns visible particles.
-> (PR needs more work and QA https://github.com/ETcodehome/ReTerraForged/pull/106)
 
 #### Volcano Pipes
 > RTF spawns volcano pipes already (rarely). Make them a usable source of lava and integrate cleanly to surrounding landscape in a cool way.
@@ -41,15 +29,6 @@
 #### Remove Defunct Cave Settings
 > The non noise carver cave settings aren't wired up to anything. I wired them up to something, but don't like the results at all. Probably should remove them all as they're extraordinarily slow and generate weird, defunct results.
 > (Tested results of wiring them up, need to do a removal and cleanup PR)
-
-#### Super Secret Task
-> Do stuff once validated
-(waiting on third party)
-
-#### RTF UI
-> Update world creation to make it clearer when an RTF world is being created
-> Update Preset menu to just be less bad and more intuitive
-(concept stage)
 
 ---
 
