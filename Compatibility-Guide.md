@@ -44,8 +44,8 @@ This is not intended to be an exhaustive list but rather a starting point guide 
 | :--- | :--- | :---: | :---: | :--- |
 | **FreeTerraForged** | Included | Yes | Yes | Runs at end of each session and generates a report on all chunks generated. Results are logged into latest.log |
 | **Chunk Loading Profiler** | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/chunk-loading-profiler) | Yes | Yes | Best utility for determining per mod features that are expensive during runtime generation. |
-| **Spark Profiler** | [TODO]() | Yes | Yes | Great all round hot path profiler with decent web interface for parsing |
-| **Chunky** | [TODO]() | Yes | Yes | Logs performance metrics to file. Best read in conjunction with native reporting. |
+| **Spark Profiler** | [Modrinth](https://modrinth.com/mod/spark/versions) | Yes | Yes | Great all round hot path profiler with decent web interface for parsing |
+| **Chunky** | [Modrinth](https://modrinth.com/plugin/chunky) | Yes | Yes | Logs performance metrics to file. Best read in conjunction with native reporting. |
 
 ---
 
