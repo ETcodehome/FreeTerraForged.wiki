@@ -60,5 +60,8 @@ This is not intended to be an exhaustive list but rather a starting point guide 
 | **No Mans Land** | [TODO]() | Yes | Yes | Bundles Biolith, Mixed Litter mods inside itself. Will trigger Biolith v3.0.14 floor upgrade warning |
 | **Galosphere** | [TODO]() | Yes | No | Has issues with how they generate their pink salt complex structure that can crash worldgen threads due to incorrect placement handling in threaded contexts. Also a bunch of broken recipes / poor newer version updates (spams logs) |
 | **Create** | [TODO]() | Yes | Yes | Opinionated ore spawns (azurite, crimsite, ochrum, limestone etc) are respected. World andesite rebalance is largely rendered irrelevant by many of the placement logic loops of FTF but otherwise fully compatible. |
+| **Terrestria** | [TODO]() | Yes | Yes |  |
+| **Still Life** | [TODO]() | Yes | No | Has issues with some of its decorators mutilating mountains with gridlike patterns. |
+| **Subterranean Wilderness Revival** | [TODO]() | Yes | Yes | Adds a lot of underground variety, plays well. Feature costs can be steep from a chunk generation speed perspective. |
 
 
