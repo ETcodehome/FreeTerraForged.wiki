@@ -1,38 +1,64 @@
+# A mod not being mentioned here does not mean it is not compatible, it just means we haven't documented its compatibility.
+
 Broadly, FTF is compatible with anything that doesn't significantly alter or try to outright control terrain generation.
-Specific advice around mod compatibility is captured below in an attempt to concretely capture tribal knowledge from the terrain generation community about what does and doesn't play nicely.
+Specific advice around mod compatibility is captured below in an attempt to concretely capture hard won tribal knowledge from the terrain generation community about what does and doesn't play nicely and why.
+
+This is not intended to be an exhaustive list but rather a starting point guide for common mods and any issues / compatibility workarounds that users should be aware of.
+
+---
 
 ## Performance mods
 
-<table>
-<tr>
-<td>
-C2ME
-https://github.com/RelativityMC/C2ME-fabric
-https://github.com/RelativityMC/C2ME-neoforge
-</td>
-<td>
-Strong recommendation
-</td>
-<td>
-**If you install no other optimization mod, this should be the one you choose.**
-Versions 0.4 or later require toggling "useDensityFunctionCompiler" in config file to false.
-https://github.com/ETcodehome/FreeTerraForged/issues/91
-This mod makes the single biggest difference by unblocking and preventing multithreading issues in minecraft world generation.
-</td>
-</tr>
-<tr>
-<td>
-FastNoise
-https://codeberg.org/ZenXArch/FastNoise
-</td>
-<td>
-Avoid
-</td>
-<td>
-Causes network protocol error on complex mod stacks / deep / tall worlds due to biome count tied unsafe optimizations
-https://codeberg.org/ZenXArch/FastNoise/issues/36
-</td>
-</tr>
-</table>
+| Mod | Link | Compatible | Recommended | Notes |
+| :--- | :--- | :---: | :---: | :--- |
+| **C2ME** | [GitHub](https://github.com/RelativityMC/C2ME-fabric) | Yes | Strong recommendation | **If you install no other optimization mod, this should be the one you choose.**<br>Versions 0.4 or later require toggling `useDensityFunctionCompiler` in config file to `false`.<br>Makes the single biggest difference to chunk generation speeds by preventing multithreading issues in world generation. |
+| **FastNoise** | [Codeberg](https://codeberg.org/ZenXArch/FastNoise) | Yes | Avoid | Causes network protocol error on complex mod stacks.<br>Has negligible effect on modern generation stacks. |
+| **Noisium** | [GitHub](https://github.com/Steveplays28/noisium) | No | Avoid | Deprecated. Features are covered by larger optimization suites. Causes visible blocky grid artifacts during world generation |
+| **ScalableLux** | [GitHub](https://github.com/RelativityMC/ScalableLux) | Yes | Recommended | Lightmap updates on large vertical height worlds can get expensive. This optimizes those lighting engine calculations. |
 
-##
+---
+
+## Library / Compatibility Layers
+
+| Mod | Link | Compatible | Notes |
+| :--- | :--- | :---: | :--- |
+| **Biolith** | [GitHub](https://github.com/TerraformersMC/Biolith) | No known issues | If used version higher than v3.0.14 is rigidly enforced in FTF releases after v0.0.6005 to avoid issues with biome previews. |
+| **Lithostitched** | [GitHub](https://github.com/Apollounknowndev/lithostitched) | No known issues |  |
+| **TerraBlender** | [GitHub](https://github.com/glitchfiend/terrablender) | No known issues |  |
+
+---
+
+## Worldgen Utility
+| Mod | Link | Compatible | Notes |
+| :--- | :--- | :---: | :--- |
+| **WorldEdit** | [Modrinth](https://modrinth.com/plugin/worldedit) | No known issues |  |
+| **Structurify** | [TODO]() | Works, leaks ram | Known world generation ram leak in versions later than v2.0.28<br>Recommend downgrading if running long running pregen operations |
+| **Featurify** | [TODO]() | Works, known issues | Featurify versions later than v2.0.0 don't play nice with TerraBlender. They moved into also doing Biome edits with mixed results. Unclear why a feature mod is deciding to now do biome edits. We don't need or appreciate further biome incompatibility sources. |
+| **Chunky** | [TODO]() | Works | Gold standard for extended chunk pregeneration |
+
+---
+
+## Profiling
+
+| Mod | Link | Compatible | Recommended | Notes |
+| :--- | :--- | :---: | :---: | :--- |
+| **FreeTerraForged** | Included | Yes | Yes | Runs at end of each session and generates a report on all chunks generated. Results are logged into latest.log |
+| **Chunk Loading Profiler** | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/chunk-loading-profiler) | Yes | Yes | Best utility for determining per mod features that are expensive during runtime generation. |
+| **Spark Profiler** | [TODO]() | Yes | Yes | Great all round hot path profiler with decent web interface for parsing |
+| **Chunky** | [TODO]() | Yes | Yes | Logs performance metrics to file. Best read in conjunction with native reporting. |
+
+---
+
+## Biome mods
+
+| Mod | Link | Compatible | Recommended | Notes |
+| :--- | :--- | :---: | :---: | :--- |
+| **Regions Unexplored** | [TODO]() | Yes | Yes |  |
+| **Natures Spirit** | [TODO]() | Yes | Yes | Issues with square grid patterns on mountains from this have been patched in FTF releases later than v0.0.6005 |
+| **Oh The Biomes We've Gone** | [TODO]() | Yes | Yes |  |
+| **Hybrid Acquatic** | [TODO]() | Yes | No | Causes issues with mountains being capped at y384<br>https://github.com/ETcodehome/FreeTerraForged/issues/92 <br>Can be resolved with minimal edits (see issue)<br>Reports of introduced issues for super deep ocean worlds.|
+| **No Mans Land** | [TODO]() | Yes | Yes | Bundles Biolith, Mixed Litter mods inside itself. Will trigger Biolith v3.0.14 floor upgrade warning |
+| **Galosphere** | [TODO]() | Yes | No | Has issues with how they generate their pink salt complex structure that can crash worldgen threads due to incorrect placement handling in threaded contexts. Also a bunch of broken recipes / poor newer version updates (spams logs) |
+| **Create** | [TODO]() | Yes | Yes | Opinionated ore spawns (azurite, crimsite, ochrum, limestone etc) are respected. World andesite rebalance is largely rendered irrelevant by many of the placement logic loops of FTF but otherwise fully compatible. |
+
+
