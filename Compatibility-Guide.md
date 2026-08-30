@@ -61,7 +61,7 @@ This is not intended to be an exhaustive list but rather a starting point guide 
 | **Galosphere** | [TODO]() | Yes | No | Has issues with how they generate their pink salt complex structure that can crash worldgen threads due to incorrect placement handling in threaded contexts. Also a bunch of broken recipes / poor newer version updates (spams logs) |
 | **Create** | [TODO]() | Yes | Yes | Opinionated ore spawns (azurite, crimsite, ochrum, limestone etc) are respected. World andesite rebalance is largely rendered irrelevant by many of the placement logic loops of FTF but otherwise fully compatible. |
 | **Terrestria** | [TODO]() | Yes | Yes |  |
-| **Still Life** | [TODO]() | Yes | No | Has issues with some of its decorators mutilating mountains with gridlike patterns. |
+| **Still Life** | [TODO]() | Yes | No | Has issues with some of its decorators mutilating mountains with gridlike patterns. Deep dark biomes will sometimes poke through ground surfaces. |
 | **Subterranean Wilderness Revival** | [TODO]() | Yes | Yes | Adds a lot of underground variety, plays well. Feature costs can be steep from a chunk generation speed perspective. |
 | **WWOO** | [Modrinth](https://modrinth.com/mod/wwoo) | Yes | Yes | Works well as a vanilla biome replacer |
 | **WWEE** | [Modrinth](https://modrinth.com/mod/wwoo) | No | No | Interferes more heavily by trying to be a terrain generator. |
