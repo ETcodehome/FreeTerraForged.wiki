@@ -53,9 +53,9 @@ This is not intended to be an exhaustive list but rather a starting point guide 
 
 | Mod | Link | Compatible | Recommended | Notes |
 | :--- | :--- | :---: | :---: | :--- |
-| **Regions Unexplored** | [Modrinth](https://modrinth.com/mod/regions-unexplored) | Yes | Yes | Adds many new biomes above and below ground in the Overworld. Plays nicely with other biome mods like Biomes oh Plenty and Oh the Biomes We've Gone. You may want to make additional tweaks to prevent overlap or make other biomes spawn using the mod's config or a mod like Biome Replacer. Expect a hit to performance while generating. |
-| **Biomes O' Plenty** | [Modrinth](https://modrinth.com/mod/biomes-o-plenty) | Yes | Yes | Adds many new biomes above and below ground in the Overworld. Plays nicely with other biome mods like Regions Unexplored and Oh the Biomes We've Gone. You may want to make additional tweaks to prevent overlap or make other biomes spawn using the mod's config or a mod like Biome Replacer. Expect a hit to performance while generating. |
-| **Oh The Biomes We've Gone** | [Modrinth](https://modrinth.com/mod/oh-the-biomes-weve-gone) | Yes | Yes | Adds many new biomes in the Overworld. Plays nicely with other biome mods like Biomes oh Plenty and Regions Unexplored. You may want to make additional tweaks to prevent overlap or make other biomes spawn using the mod's config or a mod like Biome Replacer. Expect a hit to performance while generating. |
+| **Regions Unexplored** | [Modrinth](https://modrinth.com/mod/regions-unexplored) | Yes | Yes | Adds many new biomes above and below ground in the Overworld. Expect a medium hit to performance while generating. |
+| **Biomes O' Plenty** | [Modrinth](https://modrinth.com/mod/biomes-o-plenty) | Yes | Yes | Adds many new biomes above and below ground in the Overworld. Expect a small hit to performance while generating. |
+| **Oh The Biomes We've Gone** | [Modrinth](https://modrinth.com/mod/oh-the-biomes-weve-gone) | Yes | Yes | Adds many new biomes in the Overworld. Expect a small hit to performance while generating. |
 | **Natures Spirit** | [TODO]() | Yes | Yes | Issues with square grid patterns on mountains from this have been patched in FTF releases later than v0.0.6005 |
 | **Hybrid Acquatic** | [TODO]() | Yes | No | Causes issues with mountains being capped at y384<br>https://github.com/ETcodehome/FreeTerraForged/issues/92 <br>Can be resolved with minimal edits (see issue)<br>Reports of introduced issues for super deep ocean worlds.|
 | **No Mans Land** | [Modrinth](https://modrinth.com/mod/no-mans-land) | Yes | Yes | Bundles Biolith, Mixed Litter mods inside itself. Disable Mixed Litter in configs, if you don't want it. The Biolith bundle currently has no fix and will trigger the Biolith v3.0.14 floor upgrade warning. |
@@ -64,7 +64,7 @@ This is not intended to be an exhaustive list but rather a starting point guide 
 | **Terrestria** | [TODO]() | Yes | Yes |  |
 | **Still Life** | [TODO]() | Yes | No | Has issues with some of its decorators mutilating mountains with gridlike patterns. Deep dark biomes will sometimes poke through ground surfaces. |
 | **Subterranean Wilderness Revival** | [TODO]() | Yes | Yes | Adds a lot of underground variety, plays well. Feature costs can be steep from a chunk generation speed perspective. |
-| **WWOO** | [Modrinth](https://modrinth.com/mod/wwoo) | Yes | Yes | Works well as a vanilla biome replacer but will have a noticeable impact to pregeneration speeds. |
+| **WWOO** | [Modrinth](https://modrinth.com/mod/wwoo) | Yes | Yes | Works well as a vanilla biome replacer but will have a large impact on pregeneration speeds. |
 | **WWEE** | [Modrinth](https://modrinth.com/mod/wwoo) | No | No | Interferes more heavily by trying to be a terrain generator. |
 
 
