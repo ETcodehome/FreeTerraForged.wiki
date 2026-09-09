@@ -11,7 +11,7 @@ This is not intended to be an exhaustive list but rather a starting point guide 
 
 | Mod | Link | Compatible | Recommended | Notes |
 | :--- | :--- | :---: | :---: | :--- |
-| **C2ME** | [GitHub](https://github.com/RelativityMC/C2ME-fabric) | Yes | Strong recommendation | **If you install no other optimization mod, this should be the one you choose.**<br>Versions 0.4 or later require toggling `useDensityFunctionCompiler` in config file to `false`.<br>Makes the single biggest difference to chunk generation speeds by preventing multithreading issues in world generation. |
+| **C2ME** | [GitHub](https://github.com/RelativityMC/C2ME-fabric) | Yes | Strong recommendation | **If you install no other optimization mod, this should be the one you choose.**<br>Makes the single biggest difference to chunk generation speeds by preventing multithreading issues in world generation. |
 | **FastNoise** | [Codeberg](https://codeberg.org/ZenXArch/FastNoise) | Yes | Avoid | Causes network protocol error on complex mod stacks.<br>Has negligible effect on modern generation stacks. |
 | **Noisium** | [GitHub](https://github.com/Steveplays28/noisium) | No | Avoid | Deprecated. Features are covered by larger optimization suites. Causes visible blocky grid artifacts during world generation |
 | **ScalableLux** | [GitHub](https://github.com/RelativityMC/ScalableLux) | Yes | Recommended | Lightmap updates on large vertical height worlds can get expensive. This optimizes those lighting engine calculations. |
@@ -22,7 +22,7 @@ This is not intended to be an exhaustive list but rather a starting point guide 
 
 | Mod | Link | Compatible | Notes |
 | :--- | :--- | :---: | :--- |
-| **Biolith** | [GitHub](https://github.com/TerraformersMC/Biolith) | No known issues | If used version higher than v3.0.14 is rigidly enforced in FTF releases after v0.0.6005 to avoid issues with biome previews. |
+| **Biolith** | [GitHub](https://github.com/TerraformersMC/Biolith) | Known issues | If used version higher than v3.0.14 is rigidly enforced in FTF releases after v0.0.6005 to avoid issues with biome previews. Causes incomplete snow decorations on trees. |
 | **Lithostitched** | [GitHub](https://github.com/Apollounknowndev/lithostitched) | No known issues |  |
 | **TerraBlender** | [GitHub](https://github.com/glitchfiend/terrablender) | No known issues |  |
 
@@ -58,7 +58,7 @@ This is not intended to be an exhaustive list but rather a starting point guide 
 | **Oh The Biomes We've Gone** | [Modrinth](https://modrinth.com/mod/oh-the-biomes-weve-gone) | Yes | Yes | Adds many new biomes in the Overworld. Expect a small hit to performance while generating. |
 | **Natures Spirit** | [TODO]() | Yes | Yes | Issues with square grid patterns on mountains from this have been patched in FTF releases later than v0.0.6005 |
 | **Hybrid Acquatic** | [TODO]() | Yes | No | Causes issues with mountains being capped at y384<br>https://github.com/ETcodehome/FreeTerraForged/issues/92 <br>Can be resolved with minimal edits (see issue)<br>Reports of introduced issues for super deep ocean worlds.|
-| **No Mans Land** | [Modrinth](https://modrinth.com/mod/no-mans-land) | Yes | Yes | Bundles Biolith, Mixed Litter mods inside itself. Disable Mixed Litter in configs, if you don't want it. The Biolith bundle currently has no fix and will trigger the Biolith v3.0.14 floor upgrade warning. |
+| **No Mans Land** | [Modrinth](https://modrinth.com/mod/no-mans-land) | Yes | Yes | Bundles Biolith, Mixed Litter mods inside itself. Disable Mixed Litter in configs, if you don't want it. The Biolith bundled with NML will trigger the Biolith v3.0.14 floor upgrade warning. No Mans Land is not fully compatible with C2ME's density function compiler and will change biome layouts and not function entirely as intended. This can be toggled false in C2ME's config files. |
 | **Galosphere** | [Modrinth](https://modrinth.com/mod/galosphere) | Yes | No | Has issues with how they generate their pink salt complex structure that can crash worldgen threads due to incorrect placement handling in threaded contexts. Also a bunch of broken recipes / poor newer version updates (spams logs) |
 | **Create** | [Modrinth](https://modrinth.com/mod/create) | Yes | Yes | Opinionated ore spawns (azurite, crimsite, ochrum, limestone etc) are respected. World andesite rebalance is largely rendered irrelevant by many of the placement logic loops of FTF but otherwise fully compatible. |
 | **Terrestria** | [TODO]() | Yes | Yes |  |
