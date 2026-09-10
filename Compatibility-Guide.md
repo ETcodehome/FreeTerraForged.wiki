@@ -53,7 +53,7 @@ This is not intended to be an exhaustive list but rather a starting point guide 
 
 | Mod | Link | Compatible | Recommended | Notes |
 | :--- | :--- | :---: | :---: | :--- |
-| **Regions Unexplored** | [Modrinth](https://modrinth.com/mod/regions-unexplored) | Yes | Yes | Adds many new biomes above and below ground in the Overworld. Expect a medium hit to performance while generating. |
+| **Regions Unexplored** | [Modrinth](https://modrinth.com/mod/regions-unexplored) | Yes | Yes | Adds many new biomes above and below ground in the Overworld. Expect a medium hit to performance while generating. Suggest modifying .minecraft\config\regions_unexplored\common.json config value "weight_multiplier" to 3.0 to prevent small RU biome clusters. |
 | **Biomes O' Plenty** | [Modrinth](https://modrinth.com/mod/biomes-o-plenty) | Yes | Yes | Adds many new biomes above and below ground in the Overworld. Expect a small hit to performance while generating. |
 | **Oh The Biomes We've Gone** | [Modrinth](https://modrinth.com/mod/oh-the-biomes-weve-gone) | Yes | Yes | Adds many new biomes in the Overworld. Expect a small hit to performance while generating. |
 | **Natures Spirit** | [TODO]() | Yes | Yes | Issues with square grid patterns on mountains from this have been patched in FTF releases later than v0.0.6005 |
