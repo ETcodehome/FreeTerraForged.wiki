@@ -694,14 +694,15 @@ Issues with river forks not obeying branch settings. Not super bothered by this 
 
 ### 12.11 Edge Case: Extreme Values
 - [x] ✅ Set scale to Huge with high erosion
-- [ ] Test with sea level at max/min
-- [ ] Test with lava level at max/min
-- [ ] Verify extremely small island size still works
+- [x] ✅ Test with sea level at max/min
+- [x] 😐 Test with lava level at max/min: 
+> lava above world height eats bedrock wtf
+- [x] ✅ Verify extremely small island size still works
 - [x] ❌ Test zero coverage cave biomes
-All noise weights at zero and caves are still spawning (regression)
+> All noise weights at zero and caves are still spawning (regression)
 - [x] ✅ Confirm negative seed handling
 - [x] 😐 Test maximum numeric precision preserved
-Only known issue with high gain / lacunarity encountered
+> Only known issue with high gain / lacunarity encountered
 - [x] ✅ Check bedrock is solid / complete
 
 ### 12.12 Edge Case: Special Seed Values
