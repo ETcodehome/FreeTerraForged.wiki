@@ -690,13 +690,12 @@ Issues with river forks not obeying branch settings. Not super bothered by this 
 ### 12.10 Dialog & Modal Behavior
 - [ ] Test "Done" button saves changes
 - [ ] Verify "Cancel" button discards changes
-- [ ] Confirm modal can't be closed unintentionally
 - [ ] Test ESC key closes modal appropriately
-- [ ] Validate modal backdrop blocks interaction
 
 ### 12.11 Edge Case: Extreme Values
-- [ ] Set scale to Huge with high erosion
+- [x] ✅ Set scale to Huge with high erosion
 - [ ] Test with sea level at max/min
+- [ ] Test with lava level at max/min
 - [ ] Verify extremely small island size still works
 - [x] ❌ Test zero coverage cave biomes
 All noise weights at zero and caves are still spawning (regression)
@@ -713,13 +712,20 @@ Only known issue with high gain / lacunarity encountered
 - [x] ✅ Test seed randomization produces variety
 
 ### 12.13 Structure validation
-- [ ] Each variety of villages spawns, and appears to spawn sensibly
-- [ ] Ocean Mounments spawn sensibly
-- [ ] Trail ruins spawn sensibly
-- [ ] Trial chambers spawn sensibly
-- [ ] Strongholds spawn sensibly
+- [x] ✅ Each variety of villages spawns, and appears to spawn sensibly
+- [x] ✅ Ocean Monuments spawn sensibly, on the sea floor, with no extra water flaoting in the sky above
+- [x] ✅ Trail ruins spawn sensibly
+- [x] ✅ Trial chambers spawn sensibly
+- [x] ✅ Strongholds spawn sensibly
+- [x] ✅ Mineshafts generate
+- [x] ✅ Jungle temples spawn
+- [x] ✅ Woodland mansions spawn
 
 ### 12.14 Cross dimensional testing
-- [ ] Validate the nether isn't full of overworld nonsense by spawning in and flying ~5-10k. check for flaoting rivers.
-- [ ] Validate the end isn't full of overworld nonsense by spawning in and flying ~5-10k. check for flaoting rivers.
-- [ ] Validate biomes / noise gen isnt touched or otherwise cooked in both.
+- [x] ✅ Validate the nether isn't full of overworld nonsense by spawning in and flying ~5-10k. check for floating rivers.
+- [x] ✅ Validate the end isn't full of overworld nonsense by spawning in and flying ~5-10k. check for floating rivers.
+- [x] ✅ Validate biomes / noise gen isnt touched or otherwise cooked in both.
+
+### Mobs
+- [x] ✅ Mobs spawn everywhere expected
+- [x] ✅ Spawner small dungeons generate
