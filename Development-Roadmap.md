@@ -26,34 +26,6 @@
 > Actually document all the settings so you can just point people at supporting documentation which will be important if bulk popularity
 > (Started at https://github.com/ETcodehome/ReTerraForged/wiki/World-Settings)
 
-#### Remove Defunct Cave Settings
-> The non noise carver cave settings aren't wired up to anything. I wired them up to something, but don't like the results at all. Probably should remove them all as they're extraordinarily slow and generate weird, defunct results.
-> (Tested results of wiring them up, need to do a removal and cleanup PR)
-
----
-
-### squinch
-
-#### Improve Archipelago Generation ([#18](https://github.com/ETcodehome/FreeTerraForged/issues/18))
-> Three separate things contributing to the vertical island coastal walls:
-> - One of the noises used to roughen island coastlines can fold back over itself and create sudden drops.
-> - The island-to-ocean transition stays pretty much the same width no matter how much deeper the ocean gets, so it becomes much steeper at large oceanDepth values.
-> - Islands near continents are faded point by point, which can clip or sharply distort part of an island.
->
-> I think the island generator needs to:
-> - Treat each island as a distinct shape
-> - Work from actual distances in blocks to both its own shoreline and nearby continents.
->
-> That would let it scale the ocean transition properly, and place/exclude islands correctly rather than clipping them. (conceptual stage)
-
-#### Fix Trail Ruins
-> Addressing the fact that trail ruins are painfully obvious due to shitty placement locations natively.
-> (conceptual stage)
-
----
-
-### prof
-
 #### Settings Migration
 > Migrating to align settings with 0.0.7 codebase for interoperability and easier settings addition for developers
 > (proven, at implementation stage)
@@ -61,6 +33,10 @@
 #### ErodeFeature -> ErodeSurfaceDecorator
 > Migrate Erode feature from a feature to a surface decorator so its more correctly earlier in the worldgen pipeline and has to cleanup fewer artifacts like grass block removal. 
 > (conceptual stage)
+
+---
+
+### squinch
 
 ---
 
