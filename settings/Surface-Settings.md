@@ -1,8 +1,6 @@
-# Surface Settings
-
 These controls adjust how exposed slopes are covered with grass, soil, loose gravel, and rock. They
 are part of the surface erosion decorator. For river channels and hills, see
-[River Settings](river).
+[River Settings](river-settings).
 
 ## Erosion decorator
 

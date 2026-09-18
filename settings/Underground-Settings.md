@@ -1,5 +1,3 @@
-# Underground Settings
-
 This page controls underground cave shapes and which biomes appear below the surface. Cave shapes
 decide where air-filled spaces form. Underground biome settings decide what those spaces look like
 and which surface biomes can continue underground.
@@ -17,7 +15,7 @@ and which surface biomes can continue underground.
 |            | **Ravine Carver Probability** | The editor shows and saves this slider. Current generation ignores its value, so changing it has no effect on ravines. |
 
 Each cave chance slider controls a different cave shape. Underground biome settings control biome
-choices. Cave generation also uses the world height and depth chosen on [World Settings](world).
+choices. Cave generation also uses the world height and depth chosen on [World Generation Settings](world-generation-settings).
 
 ## Underground biomes
 

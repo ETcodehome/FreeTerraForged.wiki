@@ -1,5 +1,3 @@
-# River Settings
-
 This page controls river layouts, channels, widened river sections, wetlands, and effects on water
 particles and boats. River layout and terrain controls shape the land. **River Flow Dynamics**
 controls particles and boat movement.

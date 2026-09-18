@@ -1,7 +1,5 @@
-# Climate Settings
-
 This page shapes the temperature and moisture patterns used to choose surface biomes. It also
-controls the size and irregularity of biome regions. [Terrain Settings](terrain) and [World Settings](world)
+controls the size and irregularity of biome regions. [Terrain Settings](terrain-settings) and [World Generation Settings](world-generation-settings)
 pages control land shape.
 
 ## Temperature and moisture

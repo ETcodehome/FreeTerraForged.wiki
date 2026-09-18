@@ -1,7 +1,5 @@
-# Terrain Settings
-
 This page shapes where different landforms appear and how tall, broad, or varied they are.
-[Climate Settings](climate) controls the temperature and moisture patterns used to choose biomes.
+[Climate Settings](climate-settings) controls the temperature and moisture patterns used to choose biomes.
 
 ## General terrain
 
@@ -38,7 +36,7 @@ The style groups are listed below.
 |            | **Mountains**   | Tall, rugged mountain ranges.                                                                                                                                                                           |
 |            | **Volcano**     | Forms volcanic cones and their surrounding slopes. **Weight** affects how often they appear. The visible **Base Scale**, **Vertical Scale**, and **Horizontal Scale** sliders currently have no effect. |
 
-When **Uplift** is selected on the [World Settings](world) page, the editor locks some height
+When **Uplift** is selected on the [World Generation Settings](world-generation-settings) page, the editor locks some height
 controls to keep land above its raised continental floor.
 
 Newly generated chunks use the updated terrain settings.

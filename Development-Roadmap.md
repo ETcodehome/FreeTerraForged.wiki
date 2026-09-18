@@ -24,7 +24,7 @@
 
 #### Wiki Documentation & Settings Audit
 > Actually document all the settings so you can just point people at supporting documentation which will be important if bulk popularity
-> (Started at the [World Settings screen guide](settings/world))
+> (Started at the [World Generation Settings screen guide](world-generation-settings))
 
 #### Settings Migration
 > Migrating to align settings with 0.0.7 codebase for interoperability and easier settings addition for developers

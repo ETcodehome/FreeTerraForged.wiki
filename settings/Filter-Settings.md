@@ -1,5 +1,3 @@
-# Filter Settings
-
 These controls shape terrain during world generation. **Hydraulic Erosion** simulates small drops of
 water moving downhill. They carry material away from higher ground and leave some in lower places.
 **Smoothing** then softens nearby height differences.

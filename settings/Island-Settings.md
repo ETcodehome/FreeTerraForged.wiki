@@ -1,5 +1,3 @@
-# Island Settings
-
 This page shapes the small island groups, called **archipelagos**, that can appear away from the
 main continents. They are blended into ocean and coastal terrain. Turn **Spawn Archipelagos** on to
 use the other controls on this page. When it is off, the archipelago layer stays disabled.
@@ -35,7 +33,7 @@ form inside an eligible area. Landmass Percentage controls how much ocean is eli
 
 | Screenshot | Value              | Description                                                                                                                                   |
 | ---------- | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-|            | **Offshore Depth** | Sets the depth of the shallow underwater shelf around an island. This is separate from the overall ocean depth on the [World Settings](world) page. |
+|            | **Offshore Depth** | Sets the depth of the shallow underwater shelf around an island. This is separate from the overall ocean depth on the [World Generation Settings](world-generation-settings) page. |
 |            | **Shallows Width** | Sets how wide the underwater shelf and shallow transition are around an island.                                                               |
 |            | **Beach Coverage** | Controls how much of the island's outer edge is classified as beach. Higher values extend the beach zone farther inland.                      |
 

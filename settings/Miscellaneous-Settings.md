@@ -1,5 +1,3 @@
-# Miscellaneous Settings
-
 This page gathers controls for extra surface details, stone layers, cave features, and a few biome
 options. Controls that currently have no effect are marked below.
 

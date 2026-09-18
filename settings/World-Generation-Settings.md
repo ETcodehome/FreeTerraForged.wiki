@@ -1,5 +1,3 @@
-# World Settings
-
 Return to the [World Settings guide](../World-Settings) to browse all nine settings screens.
 
 This page controls the world map, coastlines, spawn location, and vertical limits.
