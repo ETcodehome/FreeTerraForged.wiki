@@ -1,7 +1,6 @@
 # World Settings
 
-Choose a settings screen in the preset editor. These guides explain what its controls change in
-everyday language. The order matches the settings screens in the editor.
+Each of the pages below relates to a page of settings found in the in-game preset editor. Contains screenshots and more detailed information about what each setting does:
 
 - [01 World](settings/world) (continents, coasts, spawn, and vertical world levels).
 - [02 Surface Settings](settings/surface) (exposed rock, scree, and soil on slopes).
