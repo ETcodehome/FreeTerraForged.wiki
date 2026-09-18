@@ -44,7 +44,7 @@
 
 #### Biome Seed offset config
 
-Following the completion of the Worldgen Compatibility Runtime, add a preset option to offset biomes from the seed. Feature request filed on issue [#169](https://github.com/ETcodehome/FreeTerraForged/issues/169)
+> Following the completion of the Worldgen Compatibility Runtime, add a preset option to offset biomes from the seed. Feature request filed on issue [#169](https://github.com/ETcodehome/FreeTerraForged/issues/169)
 
 ---
 
