@@ -1,7 +1,5 @@
 ### [Home](Home)
-
 ### [Compatibility Guide](Compatibility-Guide)
-
 ### [World Settings](World-Settings)
 
 1. [World](settings/world)
