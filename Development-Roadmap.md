@@ -42,7 +42,7 @@
 > Refactor all compatibility code in FTF and consolidate in one layer. Increase not only general compatibility but maintenance as well. Should resolve biome blending issues as a side-effect.
 > ([WIP PR](https://github.com/ETcodehome/FreeTerraForged/pull/206))
 
-#### Biome Seed offset config
+#### Biome Seed Offset Config
 
 > Following the completion of the Worldgen Compatibility Runtime, add a preset option to offset biomes from the seed. Feature request filed on issue [#169](https://github.com/ETcodehome/FreeTerraForged/issues/169)
 
