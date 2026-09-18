@@ -19,12 +19,12 @@
 > (needs review / productionizing)
 
 #### Volcano Pipes
-> RTF spawns volcano pipes already (rarely). Make them a usable source of lava and integrate cleanly to surrounding landscape in a cool way.
-> (Raw early draft PR https://github.com/ETcodehome/ReTerraForged/pull/141)
+> FreeTerraForged already generates volcano pipes, though rarely. Make them a usable source of lava and integrate cleanly to surrounding landscape in a cool way.
+> (early draft pull request)
 
 #### Wiki Documentation & Settings Audit
 > Actually document all the settings so you can just point people at supporting documentation which will be important if bulk popularity
-> (Started at https://github.com/ETcodehome/ReTerraForged/wiki/World-Settings)
+> (Started at the [World Settings screen guide](settings/world))
 
 #### Settings Migration
 > Migrating to align settings with 0.0.7 codebase for interoperability and easier settings addition for developers
