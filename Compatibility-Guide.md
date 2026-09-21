@@ -35,6 +35,7 @@ This is not intended to be an exhaustive list but rather a starting point guide 
 | **Structurify** | [Modrinth](https://modrinth.com/mod/structurify/version/neoforge-2.0.28+mc1.21.1) | Works, leaks ram | Known world generation ram leak in versions later than v2.0.28<br>Recommend downgrading if running long running pregen operations |
 | **Featurify** | [Modrinth](https://modrinth.com/mod/featurify/version/neoforge-1.0.4+mc1.21.1) | Works, known issues | Featurify versions later than v2.0.0 don't play nice with TerraBlender. They moved into also doing Biome edits with mixed results. Unclear why a feature mod is deciding to now do biome edits. We don't need or appreciate further biome incompatibility sources. |
 | **Chunky** | [Modrinth](https://modrinth.com/plugin/chunky) | Works | Gold standard for extended chunk pregeneration |
+| **Biome Replacer** | [Modrinth](https://modrinth.com/mod/biome-replacer) | No| Causes biomes to become featureless vanilla biomes |
 
 ---
 
