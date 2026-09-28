@@ -65,9 +65,7 @@ This is not intended to be an exhaustive list but rather a starting point guide 
 | **Terrestria** | [TODO]() | Yes | Yes |  |
 | **Still Life** | [TODO]() | Yes | No | Has issues with some of its decorators mutilating mountains with gridlike patterns. Deep dark biomes will sometimes poke through ground surfaces. |
 | **Subterranean Wilderness Revival** | [TODO]() | Yes | Yes | Adds a lot of underground variety, plays well. Feature costs can be steep from a chunk generation speed perspective. Since the cave biomes are actually features, FTF cave settings don't affect them. This can lead to large areas of Subterranean Caves that may not always fit. |
-
-
-| **WWOO** | [Modrinth](https://modrinth.com/mod/wwoo) | Yes | Yes | Works well as a vanilla biome replacer. Suggest using with [WWRTFO.zip](https://github.com/user-attachments/files/32717885/WWRTFO.zip) loaded via Paxi to address some snow related issues. |
+| **WWOO** | [Modrinth](https://modrinth.com/mod/wwoo) | Yes | Yes | Works well as a vanilla biome replacer. Suggest using with this fix loaded via Paxi to address some snow related issues: <br>[WWRTFO.zip](https://github.com/user-attachments/files/32717885/WWRTFO.zip)<br> |
 | **WWEE** | [Modrinth](https://modrinth.com/mod/wwoo) | No | No | Interferes more heavily by trying to be a terrain generator. |
 | **Terralith** | [Modrinth](https://modrinth.com/datapack/terralith) | Yes | Yes | Requires a manual edit to work. Download the mod version not the datapack version. Unzip the .jar file. Delete data/minecraft/dimension/overworld.json and then zip the contents back up. Rename as .jar again |
 
