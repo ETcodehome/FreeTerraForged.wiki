@@ -67,5 +67,6 @@ This is not intended to be an exhaustive list but rather a starting point guide 
 | **Subterranean Wilderness Revival** | [TODO]() | Yes | Yes | Adds a lot of underground variety, plays well. Feature costs can be steep from a chunk generation speed perspective. Since the cave biomes are actually features, FTF cave settings don't affect them. This can lead to large areas of Subterranean Caves that may not always fit. |
 | **WWOO** | [Modrinth](https://modrinth.com/mod/wwoo) | Yes | Yes | Works well as a vanilla biome replacer but will have a large impact on pregeneration speeds. |
 | **WWEE** | [Modrinth](https://modrinth.com/mod/wwoo) | No | No | Interferes more heavily by trying to be a terrain generator. |
+| **Terralith** | [Modrinth](https://modrinth.com/datapack/terralith) | Yes | Yes | Requires a manual edit to work. Download the mod version not the datapack version. Unzip the .jar file. Delete data/minecraft/dimension/overworld.json and then zip the contents back up. Rename as .jar again |
 
 
