@@ -284,6 +284,24 @@ contract does not grant surface-rule support, and a surface-rule wrapper does no
 placement semantics. The surface facet executes the selected public rule graph as-is; it does not
 infer or bypass namespace dispatch from biome-selection state.
 
+Newly exported presets explicitly acquire surface contributions from bundled mod resources before
+winner-only registry loading can hide them. Their `bundled_biome_domains` policy gives overlapping
+biome domains to the higher-priority root and otherwise recovers lower bundled roots' finite biome
+domains. The highest root supplies the default. Each domain executes its complete authored rule
+tree; a null result does not fall through into another contribution's fallback. This is an explicit
+FTF composition policy, not an inference of every mod author's intentions.
+
+User or unknown-origin resources are replacement barriers, and Minecraft resource filters remain
+authoritative. Old inheritance markers default to `replace`; unmarked settings retain their authored
+meaning. Referenced biome/noise resources use ordinary frozen registry winners. FTF does not import
+companion terrain geometry with surface content. Opaque nodes can execute unchanged when no domain
+analysis is needed or an enclosing finite biome guard proves their domain; unsupported required
+analysis reports a surface capability failure. Preview does not require that surface facet.
+
+The compiled graph retains immutable resource/pack/order/fingerprint/domain provenance, not resource
+managers or loader callbacks. New inputs are acquired for a new owner on reload; prior snapshots
+are unchanged. Existing generated chunks are not rewritten.
+
 ## Density extent
 
 Each noise-fill request owns one immutable vertical extent used by both allocation and traversal.
