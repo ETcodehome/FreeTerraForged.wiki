@@ -6,7 +6,7 @@ use the other controls on this page. When it is off, the archipelago layer stays
 
 ## Where islands can appear
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>
@@ -43,7 +43,7 @@ form inside an eligible area. Landmass Percentage controls how much ocean is eli
 
 ## Island height and shape
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>
@@ -107,7 +107,7 @@ form inside an eligible area. Landmass Percentage controls how much ocean is eli
 
 ## Underwater edge and beaches
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>

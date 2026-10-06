@@ -11,7 +11,7 @@ This page controls the world map, coastlines, spawn location, and vertical limit
 Chooses the broad continent layout. MULTI_IMPROVED and UPLIFT share the newer continent controls.
 UPLIFT also creates raised continents and supports 3D rivers.
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>
@@ -47,7 +47,7 @@ UPLIFT also creates raised continents and supports 3D rivers.
 
 Controls continent edges for MULTI and SINGLE. The editor enables it for those types.
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>
@@ -79,7 +79,7 @@ Controls continent edges for MULTI and SINGLE. The editor enables it for those t
 Sets the typical size of continents. Larger values create broader continents and longer travel
 distances.
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>
@@ -115,7 +115,7 @@ distances.
 
 Moves continent centers away from a regular grid. Higher values make placement less regular.
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>
@@ -151,7 +151,7 @@ Moves continent centers away from a regular grid. Higher values make placement l
 
 Sets the share of continent positions left as ocean. Higher values create wider open-water areas.
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>
@@ -193,7 +193,7 @@ Sets the share of continent positions left as ocean. Higher values create wider 
 Sets how much continent sizes can vary. Higher values allow more positions to produce smaller
 continents.
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>
@@ -229,7 +229,7 @@ continents.
 
 Sets how many layers of coastline detail are combined. More layers add finer detail.
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>
@@ -261,7 +261,7 @@ Sets how many layers of coastline detail are combined. More layers add finer det
 Sets how strongly each detail layer changes the coastline. Higher values create more irregular
 coastal shapes.
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>
@@ -303,7 +303,7 @@ coastal shapes.
 Sets how much smaller each added detail layer becomes. Higher values add finer details over shorter
 distances.
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>
@@ -345,7 +345,7 @@ distances.
 These sliders mark positions along the map from ocean to inland. The editor keeps them in order. The
 gaps between values set transition widths. Wider gaps create gradual transitions.
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>
@@ -399,7 +399,7 @@ gaps between values set transition widths. Wider gaps create gradual transitions
 Chooses where the world places you. Safe spawn checks can move the final position to a nearby
 suitable location.
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>
@@ -436,7 +436,7 @@ suitable location.
 Sets the highest Y level in the world. Taller worlds leave more room for mountains and raised
 continents.
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>
@@ -473,7 +473,7 @@ continents.
 Sets how far the world extends below Y=0. Greater depth leaves more room for deep caves and
 underground terrain.
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>
@@ -503,9 +503,9 @@ underground terrain.
 ### Ocean Depth
 
 Sets how far the ocean floor can extend below the waterline. The range adjusts with Sea Level and
-World Depth.
+World Depth. Ocean Depth can be set as shallow as 10 blocks below Sea Level or as deep as 10 blocks above World Depth.
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>
@@ -515,9 +515,19 @@ World Depth.
   </thead>
   <tbody>
     <tr>
-      <td width="380"></td>
-      <td><strong>Ocean Depth</strong></td>
-      <td>Sets the depth of the seabed below the waterline.</td>
+      <td width="380"><img alt="Ocean Depth 10 example" src="https://github.com/user-attachments/assets/bfce0a6a-bb17-4b99-a7a2-c1e8c08d6360" /></td>
+      <td><strong>63</strong></td>
+      <td>The most shallow ocean possible, 10 blocks below whatever Sea Level is set to. At this depth, ocean structures will protrude out of the ocean.</td>
+    </tr>
+    <tr>
+      <td width="380"><img alt="Ocean Depth 63 example" src="https://github.com/user-attachments/assets/7cd45f5b-4bd4-4fae-a08e-8785dcaf5f03" /></td>
+      <td><strong>63</strong></td>
+      <td>If Sea Level is set to 63, then an Ocean Depth of 63 matches vanilla Minecraft&#x27;s depth. With these settings, the lowest possible value for the ocean floor is `y = 0`</td>
+    </tr>
+    <tr>
+      <td width="380"><img alt="Ocean Depth 1077 example" src="https://github.com/user-attachments/assets/b371141f-7917-4e0f-9664-e879557d8420" /></td>
+      <td><strong>63</strong></td>
+      <td>If Sea Level is set to 63 and World Depth is set to 1024 then this is the deepest the ocean can get. With these settings, the lowest possible value for the ocean floor is `y = 1014`, 10 blocks above the World Depth. At this depth the ocean floor becomes more itneresting, with underwater mountains, valleys, and deep trenches possible.</td>
     </tr>
   </tbody>
 </table>
@@ -527,7 +537,7 @@ World Depth.
 Sets the Y level of the main waterline. This also affects how the coastline transitions into the
 ocean.
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>
@@ -554,7 +564,7 @@ ocean.
 Sets the general height below which underground spaces can fill with lava. Sea Level also limits the
 result.
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>

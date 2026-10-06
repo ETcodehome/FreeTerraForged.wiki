@@ -6,7 +6,7 @@ water moving downhill. They carry material away from higher ground and leave som
 
 ## Hydraulic erosion
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>
@@ -54,7 +54,7 @@ is applied.
 
 ## Smoothing
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>

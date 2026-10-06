@@ -9,7 +9,7 @@ controls the size and irregularity of biome regions. [Terrain Settings](terrain-
 Temperature and moisture are separate maps. Together they help determine which biome fits each
 location. The controls use the same terms in both maps.
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>
@@ -51,7 +51,7 @@ spread.
 
 ## Biome shape
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>
@@ -88,7 +88,7 @@ spread.
 These settings add irregularity near biome boundaries. Region size is set above. The edge settings
 change which climate is sampled near a boundary.
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>

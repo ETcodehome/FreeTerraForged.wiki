@@ -5,7 +5,7 @@ options. Controls that currently have no effect are marked below.
 
 ## Snow and terrain materials
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>
@@ -49,7 +49,7 @@ options. Controls that currently have no effect are marked below.
 
 ## Plants and cave features
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>
@@ -83,7 +83,7 @@ options. Controls that currently have no effect are marked below.
 
 ## Biome choices
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>

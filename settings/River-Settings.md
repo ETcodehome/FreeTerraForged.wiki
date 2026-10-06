@@ -6,7 +6,7 @@ controls particles and boat movement.
 
 ## River layout
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>
@@ -34,7 +34,7 @@ Main rivers are the larger routes across a continent. Branch rivers are smaller 
 them. Each group has the same six controls, so you can tune the main channels and their branches
 separately.
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>
@@ -76,7 +76,7 @@ separately.
 These controls widen and deepen a river where it crosses flatter terrain. This creates broad pools
 along the river's route.
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>
@@ -117,7 +117,7 @@ along the river's route.
 
 Wetlands are broad, low, mounded areas alongside rivers.
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>
@@ -143,7 +143,7 @@ Wetlands are broad, low, mounded areas alongside rivers.
 
 These switches control particles and boat movement where FTF river flow data is available.
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>

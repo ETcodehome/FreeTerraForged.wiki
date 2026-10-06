@@ -6,7 +6,7 @@ biomes.
 
 ## General terrain
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>
@@ -55,7 +55,7 @@ biomes.
 
 ## Terrain styles
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>
@@ -89,7 +89,7 @@ biomes.
 
 The style groups are listed below.
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>

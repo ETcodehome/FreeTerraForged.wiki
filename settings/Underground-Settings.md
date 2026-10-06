@@ -6,7 +6,7 @@ and which surface biomes can continue underground.
 
 ## Cave shapes
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>
@@ -62,7 +62,7 @@ choices. Cave generation also uses the world height and depth chosen on
 These settings choose biome regions for underground spaces. The cave-shape settings above control
 where caves form.
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>

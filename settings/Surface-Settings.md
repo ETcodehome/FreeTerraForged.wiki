@@ -6,7 +6,7 @@ are part of the surface erosion decorator. For river channels and hills, see
 
 ## Erosion decorator
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>
@@ -47,7 +47,7 @@ then exposed rock as a slope gets steeper.
 The height controls are offsets from the generator's baseline. On uplifted continents, that baseline
 rises with the landmass, so the settings follow the raised terrain.
 
-<table>
+<table width="100%">
   <thead>
     <tr>
       <th width="380">Screenshot</th>
